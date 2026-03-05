@@ -1,1 +1,1 @@
-# Risk-and-Performance-Analysis-of-a-Simple-Stock-Portfolio
+# Risk-and-Performance-Analysis-of-a-Stock-Portfolio
